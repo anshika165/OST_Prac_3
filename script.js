@@ -1,1 +1,1 @@
-This is my script.js
+This is my script.js file 
